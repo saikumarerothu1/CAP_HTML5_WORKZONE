@@ -1,0 +1,41 @@
+{
+  "scopes": [
+    {
+      "name": "$XSAPPNAME.demoAdmin",
+      "description": "demoAdmin"
+    },
+    {
+      "name": "$XSAPPNAME.demoviewer",
+      "description": "demoviewer"
+    }
+  ],
+  "attributes": [],
+  "role-templates": [
+    {
+      "name": "demoAdmin",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.demoAdmin"
+      ],
+      "attribute-references": []
+    },
+    {
+      "name": "demoviewer",
+      "description": "generated",
+      "scope-references": [
+        "$XSAPPNAME.demoviewer"
+      ],
+      "attribute-references": []
+    }
+  ],
+  "authorities": [
+    "$ACCEPT_GRANTED_AUTHORITIES"
+  ],
+  "oauth2-configuration": {
+    "token-validity": 9000,
+    "redirect-uris": [
+      "https://*.cfapps.us10-001.hana.ondemand.com/login/callback"
+    ]
+  },
+  "xsenableasyncservice": "true"
+}

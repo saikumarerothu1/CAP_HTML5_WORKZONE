@@ -1,0 +1,5 @@
+ID,name,code,location,managerName,isActive
+c1a1f200-0001-4000-8000-000000000001,Human Resources,HR01,Hyderabad,Anil Kumar,true
+c1a1f200-0001-4000-8000-000000000002,Finance,FIN01,Bangalore,Priya Mehta,true
+c1a1f200-0001-4000-8000-000000000003,IT,IT01,Pune,Ravi Sharma,true
+c1a1f200-0001-4000-8000-000000000004,Sales,SAL01,Chennai,Lakshmi Rao,false
